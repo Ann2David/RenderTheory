@@ -1,0 +1,8 @@
+# Local Netlify folder
+.netlify
+.env
+
+.env
+.env.*
+.netlify/
+node_modules/
